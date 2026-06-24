@@ -1,0 +1,33 @@
+# Org-specific config — copy config.json.example to config.json and edit locally
+config.json
+
+# Sensitive data files — never commit these
+*.xlsx
+*.xls
+*.csv
+.env
+
+# Generated dashboard output
+dashboards/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+voice_cache/
+
+# Logs
+*.log
+gen_log*.txt
+
+# OS files
+desktop.ini
+.DS_Store
+Thumbs.db
+
+# Temporary files
+~$*
+*.tmp
+
+# Short links cache (contains URLs)
+short_links_cache.json

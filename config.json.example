@@ -1,0 +1,43 @@
+{
+  "_comment": "Copy this file to config.json and update values for your organization. Then run generate_dashboards.py.",
+
+  "org": {
+    "circle": "YOUR_CIRCLE_CODE",
+    "company": "Your Company Pvt Ltd",
+    "network": "SBI BC Network"
+  },
+
+  "months": {
+    "lmtd_short": "Apr'26",
+    "lmtd_full": "April 2026",
+    "prev_short": "May'26",
+    "prev_full": "May 2026",
+    "curr_short": "Jun'26",
+    "curr_short_alt": "June'26",
+    "curr_full": "June 2026"
+  },
+
+  "files": {
+    "calling_sheet": "Calling Sheet.xlsx",
+    "bc_report_lmtd": "BC Report - Full - APR.xlsx",
+    "bc_report_prev": "BC Report - Full - MAY.xlsx",
+    "txn_curr": "Transaction Jun'26.xlsx",
+    "txn_prev": "Transaction May'26.xlsx"
+  },
+
+  "calling_sheet_headers": {
+    "txn_count_prev": "Total Transaction Count May'26",
+    "txn_count_curr": "Total Transaction Count June'26",
+    "matm_count_prev": "mATM Transaction Count May'26",
+    "matm_count_curr": "mATM Transaction Count June'26",
+    "pb_count_prev": "Passbook printing count May'26",
+    "pb_count_curr": "Passbook printing count June'26",
+    "mtd_lmtd_section": "MTD Achievement Apr'26",
+    "mtd_prev_section": "MTD Achievement May'26",
+    "mtd_curr_section": "MTD Achievement June'26",
+    "ftd_curr_section": "FTD Achievement June'26",
+    "comm_lmtd_short": "Apr'26",
+    "comm_prev_short": "May'26",
+    "comm_curr_target": "Jun'26 Target"
+  }
+}
